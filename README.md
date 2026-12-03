@@ -40,3 +40,9 @@ Este projeto reúne práticas de organização de arquivos, criação de interfa
 ## Observação
 
 Projeto de finalidade educacional. Os personagens e marcas X-Men pertencem aos seus respectivos titulares. Não se trata de um produto oficial.
+
+## Demonstração web (GitHub Pages)
+
+Para disponibilizar a página como portfólio, abra Settings → Pages, selecione Deploy from a branch, escolha a branch main e a pasta / (root) e salve. A URL da demonstração será exibida pelo GitHub quando a publicação estiver concluída.
+
+A demonstração ainda depende da ativação do GitHub Pages nas configurações do repositório. A interação original é baseada em eventos de mouse.
