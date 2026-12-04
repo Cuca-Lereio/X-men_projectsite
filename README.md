@@ -1,48 +1,27 @@
-# X-Men | Seleção de personagens
+# X-Men — Seleção de personagens
 
-Projeto de estudo de desenvolvimento front-end: uma interface temática para explorar oito personagens dos X-Men.
+Projeto de estudo de front-end com oito personagens dos X-Men. Ao passar o cursor sobre um cartão, a página exibe a imagem, o nome e a descrição do personagem selecionado.
 
-## Funcionalidades
-
-- Seleção de personagens ao passar o cursor sobre os cartões.
-- Atualização dinâmica da imagem, do nome e da descrição do personagem selecionado.
-- Destaque visual do cartão ativo.
-- Layout com regras responsivas para telas menores.
+**[Acessar demonstração](https://cuca-lereio.github.io/X-men_projectsite/)**
 
 ## Tecnologias
 
-- HTML5: estrutura da interface e atributos de dados.
+- HTML: estrutura da página e atributos de dados.
 - CSS: estilização, Flexbox e media queries.
-- JavaScript: manipulação do DOM, eventos e funções.
-
-## Como executar
-
-1. Clone ou baixe este repositório.
-2. Abra o arquivo `index.html` em um navegador moderno.
-3. Passe o cursor sobre os cartões para explorar os personagens.
-
-Não é necessário instalar dependências ou configurar um servidor.
+- JavaScript: eventos de mouse e manipulação do DOM.
 
 ## Estrutura
 
 ```text
 index.html
 src/
-  css/       # Estilos, reset e regras responsivas
-  js/        # Lógica de seleção de personagens
-  imagens/   # Recursos visuais
+  css/
+  js/
+  imagens/
 ```
 
-## Aprendizados
+## Execução local
 
-Este projeto reúne práticas de organização de arquivos, criação de interfaces, programação orientada a eventos e atualização de conteúdo por meio do DOM.
+Clone ou baixe o repositório e abra o arquivo `index.html` no navegador. Não é necessário instalar dependências.
 
-## Observação
-
-Projeto de finalidade educacional. Os personagens e marcas X-Men pertencem aos seus respectivos titulares. Não se trata de um produto oficial.
-
-## Demonstração web (GitHub Pages)
-
-Para disponibilizar a página como portfólio, abra Settings → Pages, selecione Deploy from a branch, escolha a branch main e a pasta / (root) e salve. A URL da demonstração será exibida pelo GitHub quando a publicação estiver concluída.
-
-A demonstração ainda depende da ativação do GitHub Pages nas configurações do repositório. A interação original é baseada em eventos de mouse.
+Projeto educacional, sem vínculo oficial com os titulares da marca X-Men.
